@@ -40,3 +40,5 @@ async def get_students():
             student_data["courses"].append(course_data)
         students.append(student_data)
     return students
+
+
